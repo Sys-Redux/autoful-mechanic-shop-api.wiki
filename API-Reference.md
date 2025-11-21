@@ -1092,10 +1092,10 @@ X-RateLimit-Reset: 1679854800
 
 ## Related Documentation
 
-- **[Authentication Guide](./Authentication-Guide.md)** - JWT flow and security
-- **[Code Examples](./Code-Examples.md)** - Real-world usage patterns
-- **[Database Schema](./Database-Schema.md)** - Data model details
+- **[Authentication Guide](./Authentication-Guide)** - JWT flow and security
+- **[Code Examples](./Code-Examples)** - Real-world usage patterns
+- **[Database Schema](./Database-Schema)** - Data model details
 
 ---
 
-**[← Back to README](../README.md)**
+**[← Back to README](../README)**
