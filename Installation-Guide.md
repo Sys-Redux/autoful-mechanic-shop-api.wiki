@@ -425,10 +425,10 @@ Before deploying to production:
 
 Now that installation is complete:
 
-1. **[API Reference](./API-Reference.md)** - Learn all available endpoints
-2. **[Authentication Guide](./Authentication-Guide.md)** - Understand JWT flow
-3. **[Database Schema](./Database-Schema.md)** - See complete data model
-4. **[Code Examples](./Code-Examples.md)** - Real-world usage patterns
+1. **[API Reference](./API-Reference)** - Learn all available endpoints
+2. **[Authentication Guide](./Authentication-Guide)** - Understand JWT flow
+3. **[Database Schema](./Database-Schema)** - See complete data model
+4. **[Code Examples](./Code-Examples)** - Real-world usage patterns
 
 ---
 
@@ -440,4 +440,4 @@ Now that installation is complete:
 
 ---
 
-**[← Back to README](../README.md)**
+**[← Back to README](../README)**
