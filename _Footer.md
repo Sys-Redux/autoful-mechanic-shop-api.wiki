@@ -1,5 +1,5 @@
 - **[Installation-Guide](./Installation-Guide)** - Complete setup instructions
-- **[API-Reference](./API-Reference)** - All 31 endpoints with examples
+- **[API-Reference](../API-Reference)** - All 31 endpoints with examples
 - **[Authentication Guide](../../wiki/Authentication-Guide)** - JWT tokens & role-based access
 - **[Database Schema](../../wiki/Database-Schema)** - Entity relationships explained
 - **[Development Timeline](../../wiki/Development-Timeline)** - 7-day build breakdown
