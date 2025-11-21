@@ -587,9 +587,9 @@ def test_customer_flow():
 
 ## 📚 Related Documentation
 
-- **[API Reference](./API-Reference.md)** - All endpoints and authentication requirements
-- **[Code Examples](./Code-Examples.md)** - Real-world authentication flows
-- **[Installation Guide](./Installation-Guide.md)** - Setup SECRET_KEY and config
+- **[API Reference](./API-Reference)** - All endpoints and authentication requirements
+- **[Code Examples](./Code-Examples)** - Real-world authentication flows
+- **[Installation Guide](./Installation-Guide)** - Setup SECRET_KEY and config
 
 ---
 
@@ -601,4 +601,4 @@ def test_customer_flow():
 
 ---
 
-**[← Back to README](../README.md)**
+**[← Back to README](../README)**
