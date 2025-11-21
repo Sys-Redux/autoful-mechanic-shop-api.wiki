@@ -1,6 +1,6 @@
-- **[Installation-Guide](./Installation-Guide)** - Complete setup instructions
+- **[Installation-Guide](../wiki/Installation-Guide)** - Complete setup instructions
 - **[API-Reference](../wiki/API-Reference)** - All 31 endpoints with examples
-- **[Authentication Guide](../../wiki/Authentication-Guide)** - JWT tokens & role-based access
-- **[Database Schema](../../wiki/Database-Schema)** - Entity relationships explained
-- **[Development Timeline](../../wiki/Development-Timeline)** - 7-day build breakdown
-- **[Code Examples](../../wiki/Code-Examples)** - Real-world usage scenarios
+- **[Authentication Guide](../wiki/Authentication-Guide)** - JWT tokens & role-based access
+- **[Database Schema](../wiki/Database-Schema)** - Entity relationships explained
+- **[Development Timeline](../wiki/Development-Timeline)** - 7-day build breakdown
+- **[Code Examples](../wiki/Code-Examples)** - Real-world usage scenarios
