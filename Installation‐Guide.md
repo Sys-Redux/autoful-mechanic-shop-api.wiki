@@ -440,4 +440,4 @@ Now that installation is complete:
 
 ---
 
-**[← Back to README](../README2.md)**
+**[← Back to README](../README.md)**
