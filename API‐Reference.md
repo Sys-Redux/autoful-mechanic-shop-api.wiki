@@ -26,7 +26,7 @@ http://localhost:5000
 
 ---
 
-## 🔐 Authentication
+## Authentication
 
 Most endpoints require JWT authentication. Include the token in the `Authorization` header:
 
@@ -42,7 +42,7 @@ See **[Authentication Guide](./Authentication-Guide.md)** for detailed JWT flow.
 
 ---
 
-## 👥 Customer Endpoints (8 Routes)
+## Customer Endpoints (8 Routes)
 
 ### 1. Customer Login
 
@@ -328,7 +328,7 @@ GET /customers/top
 
 ---
 
-## 🔧 Mechanic Endpoints (7 Routes)
+## Mechanic Endpoints (7 Routes)
 
 ### 1. Mechanic Login
 
@@ -537,7 +537,7 @@ DELETE /mechanics/<id>
 
 ---
 
-## 🎫 Service Ticket Endpoints (9 Routes)
+## Service Ticket Endpoints (9 Routes)
 
 ### 1. Create Service Ticket
 
@@ -823,7 +823,7 @@ DELETE /service_tickets/<id>
 
 ---
 
-## 📦 Inventory Endpoints (7 Routes)
+## Inventory Endpoints (7 Routes)
 
 ### 1. Create Inventory Item
 
@@ -1047,7 +1047,7 @@ DELETE /inventory/<id>
 
 ---
 
-## ❌ Error Responses
+## Error Responses
 
 All endpoints return consistent error formats:
 
@@ -1070,7 +1070,7 @@ All endpoints return consistent error formats:
 
 ---
 
-## ⚡ Rate Limits
+## Rate Limits
 
 | Endpoint Type | Limit | Window |
 |---------------|-------|--------|
@@ -1090,7 +1090,7 @@ X-RateLimit-Reset: 1679854800
 
 ---
 
-## 📚 Related Documentation
+## Related Documentation
 
 - **[Authentication Guide](./Authentication-Guide.md)** - JWT flow and security
 - **[Code Examples](./Code-Examples.md)** - Real-world usage patterns
